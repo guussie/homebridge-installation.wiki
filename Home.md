@@ -101,4 +101,25 @@ In case you need to update the config.json file, you now need to do this as foll
 
     sudo nano /var/lib/homebridge/config.json
 
+# User interface
+
+In case you run Homebridge as a daemon, it is useful if you can interact with it. I therefore installed a graphical user interface, Homebridge Config UI X:
+
+    sudo npm install -g --unsafe-perm homebridge-config-ui-x
+
+You can access the interface via http://localhost:8080.
+
+The default username is admin and the default password is admin.
+
+You need to add this to your homebridge config.json file
+
+    "platforms": [
+        {
+          "platform": "config",
+          "name": "Config",
+          "port": 8080,
+          "sudo": false
+        }
+    ]
+
 
