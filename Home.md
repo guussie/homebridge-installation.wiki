@@ -49,7 +49,7 @@ And this is the corresponding code I used on the Photon:
 
     sudo nano /etc/default/homebridge
 
-Paste the following text
+Paste the following text:
 
     # Defaults / Configuration options for homebridge
     # The following settings tells homebridge where to find the config.json file and where to persist the data (i.e. pairing and others)
@@ -58,6 +58,7 @@ Paste the following text
     # If you uncomment the following line, homebridge will log more 
     # You can display this via systemd's journalctl: journalctl -f -u homebridge
     # DEBUG=*
+
 
     sudo mkdir /var/lib/homebridge
     sudo cp -r ~/.homebridge/persist /var/lib/homebridge
