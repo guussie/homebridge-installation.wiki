@@ -59,6 +59,7 @@ Paste the following text:
     # You can display this via systemd's journalctl: journalctl -f -u homebridge
     # DEBUG=*
 
+Create a new directory and copy some files:
 
     sudo mkdir /var/lib/homebridge
     sudo cp -r ~/.homebridge/persist /var/lib/homebridge
