@@ -10,6 +10,8 @@ There are many resources that describe a Homebridge installation on Raspberry Pi
 
 [Check your config.json](https://jsonlint.com)
 
+[Support for Particle Photon](https://github.com/krvarma/homebridge-particle)
+
 # Installation
 
 Install Homebridge as described on the first web site.
@@ -27,6 +29,12 @@ You now need to configure the homebridge system by editing config.json:
 You can find a lot of instructions on how to do this and it will depend on your system and the devices you are using.
 
 In my case I wanted to use Homebridge with Particle Photon. I had a particular problem with getting temperature and humidity readings displayed correctly in the Home app.
+
+First you need to install the particle plugin:
+
+    npm install -g homebridge-particle
+
+This plugin only supports on/off switches and sensors for the moment.
 
 This is the code I used in config.json:
 
@@ -121,5 +129,4 @@ You need to add this to your homebridge config.json file
           "sudo": false
         }
     ]
-
 
