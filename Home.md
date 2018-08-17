@@ -10,6 +10,8 @@ There are many resources that describe a Homebridge installation on Raspberry Pi
 
 [Check your config.json](https://jsonlint.com)
 
+# Installation
+
 Install Homebridge as described on the first web site.
 
 In my case, Homebridge was installed in /opt/node/bin/homebridge
