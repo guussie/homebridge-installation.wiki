@@ -130,3 +130,19 @@ You need to add this to your homebridge config.json file
         }
     ]
 
+# Other interesting plugins
+
+## Air quality
+
+[Air Quality](https://www.npmjs.com/package/homebridge-air-quality)
+
+    npm install -g homebridge-air-quality
+
+Get your API key here:
+
+[API Key](https://developer.airly.eu)
+
+Find your latitude and longitude here:
+
+[Latitude & longitude](https://mynasadata.larc.nasa.gov/latitudelongitude-finder/)
+
