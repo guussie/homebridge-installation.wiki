@@ -5,7 +5,9 @@ There are many resources that describe a Homebridge installation on Raspberry Pi
 # Main sources:
 
 [Main Homebridge site nfarina](https://github.com/nfarina/homebridge/wiki/Running-HomeBridge-on-a-Raspberry-Pi#running-homebridge-on-bootup-systemd)
+
 [Homebridge start on boot](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/)
+
 [Check your config.json](https://jsonlint.com)
 
 Install Homebridge as described on the first web site.
