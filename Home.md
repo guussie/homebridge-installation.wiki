@@ -146,3 +146,23 @@ Find your latitude and longitude here:
 
 [Latitude & longitude](https://mynasadata.larc.nasa.gov/latitudelongitude-finder/)
 
+Note that the config.json code on the web site does not work. An Accessory name is required. Use this code instead:
+
+    "accessories": [
+        {
+             "accessory":"AirQuality",
+             "apikey":"YOUR_API_KEY",
+             "latitude":"YOUR_LATITUDE",
+             "longitude":"YOUR_LONGITUDE",
+             "name":"Airly Air Quality",
+             "pollingInterval":300,
+             "showAirQualityIndex":true,
+             "airQualityIndexName":"Air Quality",
+             "showHumidity":true,
+             "humidityName":"Humidity",
+             "showTemperature":true,
+             "temperatureName":"Temperature"
+        }
+    ]
+
+
