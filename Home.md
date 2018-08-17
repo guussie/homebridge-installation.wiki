@@ -165,4 +165,7 @@ Note that the config.json code on the web site does not work. An Accessory name 
         }
     ]
 
+Note: currently this plugin does not seem to work.
+
+
 
