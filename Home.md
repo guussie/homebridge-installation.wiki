@@ -109,7 +109,13 @@ In case you need to update the config.json file, you now need to do this as foll
 
     sudo nano /var/lib/homebridge/config.json
 
+# Upgrade HomeBridge
+
+    sudo npm update homebrigde -g
+
 # User interface
+
+Source: [https://www.npmjs.com/package/homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x)
 
 In case you run Homebridge as a daemon, it is useful if you can interact with it. I therefore installed a graphical user interface, Homebridge Config UI X:
 
@@ -166,6 +172,5 @@ Note that the config.json code on the web site does not work. An Accessory name 
     ]
 
 Note: currently this plugin does not seem to work.
-
 
 
