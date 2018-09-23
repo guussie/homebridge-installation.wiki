@@ -57,6 +57,16 @@ And this is the corresponding code I used on the Photon:
 
     sudo nano /etc/default/homebridge
 
+# Troubleshooting
+
+First stop Homebridge
+
+    sudo systemctl stop homebridge
+
+Start Homebridge manually
+
+    /opt/node/bin/homebridge $HOMEBRIDGE_OPTS
+
 Paste the following text:
 
     # Defaults / Configuration options for homebridge
@@ -176,4 +186,3 @@ Note that the config.json code on the web site does not work. An Accessory name 
     ]
 
 Note: currently this plugin does not seem to work.
-
