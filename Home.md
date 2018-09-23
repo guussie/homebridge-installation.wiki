@@ -113,6 +113,10 @@ In case you need to update the config.json file, you now need to do this as foll
 
     sudo npm update homebrigde -g
 
+# Upgrade Node
+
+    sudo apt-get install nodejs
+
 # User interface
 
 Source: [https://www.npmjs.com/package/homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x)
@@ -172,5 +176,4 @@ Note that the config.json code on the web site does not work. An Accessory name 
     ]
 
 Note: currently this plugin does not seem to work.
-
 
