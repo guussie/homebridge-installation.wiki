@@ -16,7 +16,7 @@ There are many resources that describe a Homebridge installation on Raspberry Pi
 
 Install Homebridge as described on the first web site.
 
-In my case, Homebridge was installed in /opt/node/bin/homebridge
+In my case, Homebridge was installed in /usr/local/bin/homebridge
 
 This is a different directory than what is discussed in most of the online documentation and therefore caused some problems when I wanted to run Homebridge on boot.
 
