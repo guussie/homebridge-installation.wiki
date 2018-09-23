@@ -32,7 +32,7 @@ In my case I wanted to use Homebridge with Particle Photon. I had a particular p
 
 First you need to install the particle plugin:
 
-    npm install -g homebridge-particle
+    sudo npm install -g homebridge-particle
 
 This plugin only supports on/off switches and sensors for the moment.
 
