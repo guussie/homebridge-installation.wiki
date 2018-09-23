@@ -137,6 +137,8 @@ In case you run Homebridge as a daemon, it is useful if you can interact with it
 
 You can access the interface via http://localhost:8080.
 
+This UI is very practical as you can use it to update and check your config.json file upon save.
+
 The default username is admin and the default password is admin.
 
 You need to add this to your homebridge config.json file
