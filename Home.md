@@ -115,7 +115,16 @@ In case you need to update the config.json file, you now need to do this as foll
 
 # Upgrade Node
 
+Check current version
+
+    node -v
+
+Upgrade Node
     sudo apt-get install nodejs
+
+Check new version
+
+    node -v
 
 # Troubleshooting
 
