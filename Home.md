@@ -57,16 +57,6 @@ And this is the corresponding code I used on the Photon:
 
     sudo nano /etc/default/homebridge
 
-# Troubleshooting
-
-First stop Homebridge
-
-    sudo systemctl stop homebridge
-
-Start Homebridge manually
-
-    /opt/node/bin/homebridge $HOMEBRIDGE_OPTS
-
 Paste the following text:
 
     # Defaults / Configuration options for homebridge
@@ -126,6 +116,16 @@ In case you need to update the config.json file, you now need to do this as foll
 # Upgrade Node
 
     sudo apt-get install nodejs
+
+# Troubleshooting
+
+First stop Homebridge
+
+    sudo systemctl stop homebridge
+
+Start Homebridge manually
+
+    /opt/node/bin/homebridge $HOMEBRIDGE_OPTS
 
 # User interface
 
