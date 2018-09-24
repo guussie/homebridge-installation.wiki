@@ -230,6 +230,12 @@ make sure the json syntax is correct. If you only have one Hues bridge, the line
 
 Once done, start up homebridge and then you should have access to all non-Homekit compatible devices connected to your Hue bridge.
 
+## Xiaomi Bluetooth temperature and humidity sensor
+
+[https://github.com/hannseman/homebridge-mi-hygrothermograph#readme](https://github.com/hannseman/homebridge-mi-hygrothermograph#readme)
+[https://github.com/noble/noble#running-without-rootsudo](https://github.com/noble/noble#running-without-rootsudo)
+
+
 ## Air quality
 
 [Air Quality](https://www.npmjs.com/package/homebridge-air-quality)
