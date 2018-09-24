@@ -235,6 +235,15 @@ Once done, start up homebridge and then you should have access to all non-Homeki
 [https://github.com/hannseman/homebridge-mi-hygrothermograph#readme](https://github.com/hannseman/homebridge-mi-hygrothermograph#readme)
 [https://github.com/noble/noble#running-without-rootsudo](https://github.com/noble/noble#running-without-rootsudo)
 
+## Xiaomi Aqara plugin
+
+Resources:
+
+[https://github.com/renssies/homebridge-mi-aqara/blob/master/README.md](https://github.com/renssies/homebridge-mi-aqara/blob/master/README.md)
+[https://www.reddit.com/r/homebridge/comments/7po8q1/adding_new_sensor_to_xiaomi_gateway_homebridge/](https://www.reddit.com/r/homebridge/comments/7po8q1/adding_new_sensor_to_xiaomi_gateway_homebridge/)
+
+Set the MAC address all to lower case.
+
 
 ## Air quality
 
