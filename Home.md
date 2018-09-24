@@ -163,6 +163,73 @@ You need to add this to your homebridge config.json file
 
 # Other interesting plugins
 
+## Homebridge-hue - plugin for Philips Hue non-supported lights and accessories
+
+If you connect a non-Hue light or accessory to your Hue bridge, this device is not shown in the Apple Home app. This instruction describes how to get these devices working. I finally managed to get it working but I found the instructions on the homebridge-hue site lacking in detail and clarity. The process is a bit tedious, but it does work in the end.
+
+In this instruction I will initially show how to get a not-supported device working. Later on I will show how to also include the Xiaomi Mi devices working (using a bridge from Dresden Elektronik Raspbee Zigbee gateway ([https://www.dresden-elektronik.de/raspbee/](https://www.dresden-elektronik.de/raspbee/).
+
+Resources:
+
+[https://github.com/ebaauw/homebridge-hue](https://github.com/ebaauw/homebridge-hue)
+
+[https://developers.meethue.com/documentation/getting-started](https://developers.meethue.com/documentation/getting-started)
+
+Install homebridge-hue
+
+    npm install -g homebridge-hue
+
+On the homebridge-hue site you will find instructions how to update config.json as below:
+
+    "platforms": [
+        {
+          "platform": "Hue",
+          "users": {
+            "001788FFFExxxxxx": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", 
+            "001788FFFEyyyyyy": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+          },
+          "lights": true
+        }
+      ] 
+
+Here you see entries fro two different Hue bridges. It is said that you can also use the old V1 bridge, which is not Homekit compatible, but I have not yet tried this. I have used the square V2 bridge.
+
+The config.json entry shown above will expose all non-compatible lights and accessories through homebridge. All compatible devices are exposed through the direct bridge connection with Homekit.
+
+We need to replace "001788FFFExxxxxx" with the bridge ID. This ID you can find with you phone's Hue app. Click on Settings, Hue Bridges, then choose the bridge you want to connect. Then click in the _Information_ icon and hen you see the bridge ID. Enter this bridge ID in the config.json.
+
+Now you are halfway. Next we need to find the secret key, "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx". This is a bit more cumbersome (or at least I have not found an easier way yet).
+
+First you need to find the IP address of your Hue bridge. There are several methods indicated on the web, but it's easiest by using your phone's Hue app as described above. You can also enter
+
+    https://discovery.meethue.com
+
+Into your browser. This should give you the IP address. In the following we will assume that your Bridge's IP address is 10.0.1.14.
+
+Now enter the following address in your browser. make sure to use the correct IP address for your situation:
+
+    http://<bridge ip address>/api
+
+Enter the following text into the Message Body:
+
+    {"devicetype":"my_hue_app#iphone Peter"}
+
+Now first press the round button on your Hue bridge, then immediately click the POST button. You should get a result like this:
+
+    [
+    	{
+    		"success": {
+    			"username": "4nNESoG8p7O5Z0zruWwfelzOP8rhf-HgtT549"
+    		}
+    	}
+    ]
+
+The text between the ""is the user name you need to enter into the config.json file.
+
+make sure the json syntax is correct. If you only have one Hues bridge, the line with the user name should not end with a ",".
+
+Once done, start up homebridge and then you should have access to all non-Homekit compatible devices connected to your Hue bridge.
+
 ## Air quality
 
 [Air Quality](https://www.npmjs.com/package/homebridge-air-quality)
