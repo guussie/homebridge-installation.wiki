@@ -235,6 +235,22 @@ Once done, start up homebridge and then you should have access to all non-Homeki
 [https://github.com/hannseman/homebridge-mi-hygrothermograph#readme](https://github.com/hannseman/homebridge-mi-hygrothermograph#readme)
 [https://github.com/noble/noble#running-without-rootsudo](https://github.com/noble/noble#running-without-rootsudo)
 
+
+## Xiaomi Bluetooth Flower care sensor
+
+[https://www.npmjs.com/package/homebridge-mi-flower-care](https://www.npmjs.com/package/homebridge-mi-flower-care)
+[https://github.com/honkmaster/homebridge-mi-flower-care](https://github.com/honkmaster/homebridge-mi-flower-care)
+
+    sudo bluetoothctl
+    [bluetooth]# devices
+
+This command will list all devices discovered. The Flower Care device is marked Flower car. Copy the MAC address and paste it into the configuration file. 
+
+    exit
+
+leave bluetoothclt
+
+
 ## Xiaomi Aqara plugin
 
 Resources:
