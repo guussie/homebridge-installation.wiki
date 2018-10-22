@@ -128,6 +128,10 @@ Check new version
 
 # Troubleshooting
 
+Check the Homebridge status
+
+    sudo systemctl status homebridge
+
 First stop Homebridge
 
     sudo systemctl stop homebridge
