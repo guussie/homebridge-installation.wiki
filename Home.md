@@ -254,6 +254,9 @@ This command will list all devices discovered. The Flower Care device is marked 
 
 leave bluetoothclt
 
+Alternatively, use:
+
+    sudo hcitool lescan
 
 ## Xiaomi Aqara plugin
 
